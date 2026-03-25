@@ -1,0 +1,17 @@
+# Zig build output and cache
+zig-cache/
+zig-out/
+.zig-cache/
+
+# Project specific output
+items.json
+
+# Text editors & IDEs
+.vscode/
+.idea/
+*.swp
+
+# Emacs
+*~
+\#*\#
+.\#*
